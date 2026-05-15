@@ -1,3 +1,3 @@
 function login(username, password) {
-    return username === "admin";
+    return username === "admin12";
 }
